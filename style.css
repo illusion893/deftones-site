@@ -1,0 +1,503 @@
+/* ===== RESET & BASE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    background-color: #000;
+    color: #fff;
+    font-family: Georgia, 'Times New Roman', serif;
+    min-height: 100vh;
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+}
+
+/* ===== PAGE SWITCHING ===== */
+.page {
+    display: none;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+.page.active {
+    display: flex;
+}
+
+/* ===== FOOTER LINKS (общий стиль) ===== */
+.footer-links {
+    text-align: right;
+}
+
+.footer-links p {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+/* ===== КНОПКИ (общий стиль) ===== */
+.back-btn,
+.tickets-btn,
+.send-btn,
+.main-buttons button {
+    background: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+    padding: 15px 40px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.back-btn:hover,
+.tickets-btn:hover,
+.send-btn:hover,
+.main-buttons button:hover {
+    background: #fff;
+    color: #000;
+}
+
+/* ============================================
+   MAIN PAGE
+   ============================================ */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.support-link {
+    font-size: 20px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 30px;
+}
+
+.social-icons a {
+    font-size: 24px;
+    color: #fff;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.social-icons a:hover {
+    transform: scale(1.15);
+    opacity: 0.8;
+}
+
+.main-content {
+    position: relative;
+    flex: 1;
+    min-height: calc(100vh - 140px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.snake-bg {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 55%;
+    height: 100%;
+    background-image: url('img/snake.jpg');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.85;
+}
+
+.album-collage {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 45%;
+    height: 100%;
+    background-image: url('img/albums.jpg');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.9;
+}
+
+.center-content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.center-content h1 {
+    font-size: 64px;
+    font-weight: normal;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.out-now {
+    font-size: 32px;
+    margin-bottom: 50px;
+    font-weight: normal;
+}
+
+.main-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.main-buttons button {
+    width: 280px;
+    padding: 18px 40px;
+    font-size: 24px;
+}
+
+.main-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.main-footer p {
+    font-size: 16px;
+    margin: 0;
+}
+
+/* ============================================
+   SUPPORT PAGE
+   ============================================ */
+.support-title {
+    text-align: center;
+    font-size: 64px;
+    font-weight: normal;
+    padding: 50px 0 30px;
+    letter-spacing: 1px;
+}
+
+.support-divider {
+    border-top: 1px solid #fff;
+    margin: 0 40px 50px;
+}
+
+.support-content {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 0 40px;
+    flex: 1;
+}
+
+.support-subtitle {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 50px;
+    line-height: 1.5;
+    font-weight: normal;
+}
+
+.support-form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.form-row label {
+    font-size: 22px;
+    padding-top: 15px;
+    line-height: 1.4;
+    font-weight: normal;
+}
+
+.form-row input[type="email"],
+.form-row input[type="text"],
+.form-row textarea {
+    background: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+    padding: 15px;
+    font-size: 16px;
+    font-family: inherit;
+    width: 100%;
+    outline: none;
+}
+
+.form-row input:focus,
+.form-row textarea:focus {
+    border-color: #ccc;
+}
+
+.textarea-row {
+    align-items: stretch;
+}
+
+.textarea-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.textarea-wrapper textarea {
+    min-height: 220px;
+    resize: vertical;
+}
+
+.checkbox-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.checkbox-row p {
+    font-size: 15px;
+    margin: 0;
+    line-height: 1.5;
+    flex: 1;
+    text-align: right;
+    font-weight: normal;
+}
+
+.checkbox-row input[type="checkbox"] {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #fff;
+    background: transparent;
+    cursor: pointer;
+    accent-color: #fff;
+}
+
+.send-row label {
+    visibility: hidden;
+}
+
+.send-btn {
+    justify-self: end;
+    padding: 18px 60px;
+    font-size: 24px;
+}
+
+.support-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: 80px;
+}
+
+.support-footer p {
+    font-size: 16px;
+    margin: 0;
+}
+
+/* ============================================
+   SHOP PAGE
+   ============================================ */
+.shop-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 40px;
+}
+
+.search-icon {
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.shop-logo {
+    font-size: 52px;
+    font-weight: normal;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+.shop-actions {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 22px;
+}
+
+.cart-icon {
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.shop-nav {
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+    padding: 20px 0 25px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.shop-nav a {
+    font-size: 22px;
+    font-weight: normal;
+}
+
+.shop-nav a.active {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.shop-nav a:hover {
+    opacity: 0.8;
+}
+
+.shop-content {
+    padding: 50px 40px;
+    flex: 1;
+}
+
+.shop-section-title {
+    font-size: 32px;
+    font-weight: normal;
+    margin-bottom: 50px;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+.product-card {
+    text-align: center;
+}
+
+.product-image {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background-color: #1a1a1a;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 20px;
+}
+
+.product-name {
+    font-size: 16px;
+    margin-bottom: 12px;
+    line-height: 1.4;
+    font-weight: normal;
+    min-height: 44px;
+}
+
+.product-price {
+    font-size: 22px;
+    font-weight: normal;
+}
+
+.shop-back {
+    margin-top: 70px;
+    padding: 18px 60px;
+    font-size: 22px;
+}
+
+.shop-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.shop-footer p {
+    font-size: 16px;
+    margin: 0;
+}
+
+/* ============================================
+   TOUR PAGE
+   ============================================ */
+.tour-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 40px;
+}
+
+.tour-header h1 {
+    font-size: 52px;
+    font-weight: normal;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+.tour-header-links {
+    text-align: right;
+    font-size: 16px;
+}
+
+.tour-header-links p {
+    margin: 5px 0;
+    font-weight: normal;
+}
+
+.tour-content {
+    padding: 30px 40px 50px;
+    max-width: 1300px;
+    margin: 0 auto;
+    width: 100%;
+    flex: 1;
+}
+
+.tour-item {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    align-items: center;
+    padding: 35px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.tour-date {
+    font-size: 22px;
+    font-weight: normal;
+}
+
+.tour-location {
+    text-align: center;
+    font-size: 22px;
+    line-height: 1.5;
+    font-weight: normal;
+}
+
+.tour-location p {
+    margin: 0;
+}
+
+.tickets-btn {
+    justify-self: end;
+    padding: 18px 50px;
+    font-size: 22px;
+}
+
+.tour-footer {
+    padding: 20px 40px;
+    font-size: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.tour-footer p {
+    margin: 0;
+    font-weight: normal;
+}

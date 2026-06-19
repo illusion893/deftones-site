@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deftones</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============ MAIN PAGE ============ -->
+    <div id="main-page" class="page active">
+        <header class="main-header">
+            <a href="#" class="support-link" onclick="showPage('support'); return false;">support</a>
+            <div class="social-icons">
+    <a href="https://www.facebook.com/deftones/" target="_blank" rel="noopener noreferrer">f</a>
+    <a href="https://www.tiktok.com/@deftones" target="_blank" rel="noopener noreferrer">♪</a>
+    <a href="https://open.spotify.com/artist/6Ghvu1VvMGScGpOUJBAHNH" target="_blank" rel="noopener noreferrer">♫</a>
+    <a href="https://music.apple.com/us/artist/deftones/1092903" target="_blank" rel="noopener noreferrer">⌘</a>
+</div>
+        </header>
+
+        <main class="main-content">
+            <div class="snake-bg"></div>
+            <div class="album-collage"></div>
+
+            <div class="center-content">
+                <h1>deftones private music</h1>
+                <p class="out-now">out now</p>
+                <div class="main-buttons">
+    <button onclick="showPage('tour')">tour</button>
+    <button onclick="showPage('shop')">shop</button>
+    <button onclick="window.open('https://deftones.lnk.to/privatemusic', '_blank')">listen</button>
+    <button onclick="showPage('tour')">order</button>
+</div>
+            </div>
+        </main>
+
+        <footer class="main-footer">
+            <p>© 2026 all rights reserved</p>
+            <div class="footer-links">
+                <p>privacy policy | terms of use</p>
+                <p>cookies | cookies settings</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- ============ SUPPORT PAGE ============ -->
+    <div id="support-page" class="page">
+        <h1 class="support-title">support service</h1>
+        <div class="support-divider"></div>
+
+        <div class="support-content">
+            <p class="support-subtitle">enter your contact details<br>so that we can contact you</p>
+
+            <form class="support-form" onsubmit="return false;">
+                <div class="form-row">
+                    <label>email</label>
+                    <input type="email">
+                </div>
+                <div class="form-row">
+                    <label>name</label>
+                    <input type="text">
+                </div>
+                <div class="form-row textarea-row">
+                    <label>describe your<br>problem</label>
+                    <div class="textarea-wrapper">
+                        <textarea></textarea>
+                        <div class="checkbox-row">
+                            <p>I agree to the processing<br>of personal data in accordance<br>with the privacy policy.</p>
+                            <input type="checkbox">
+                        </div>
+                    </div>
+                </div>
+                <div class="form-row send-row">
+                    <label></label>
+                    <button type="submit" class="send-btn">send</button>
+                </div>
+            </form>
+        </div>
+
+        <footer class="support-footer">
+            <button onclick="showPage('main')" class="back-btn">back</button>
+            <p>© 2026 all rights reserved</p>
+            <div class="footer-links">
+                <p>privacy policy | terms of use</p>
+                <p>cookies | cookies settings</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- ============ SHOP PAGE ============ -->
+    <div id="shop-page" class="page">
+        <header class="shop-header">
+            <div class="search-icon">⌕</div>
+            <h1 class="shop-logo">deftones</h1>
+            <div class="shop-actions">
+                <span>USD $</span>
+                <div class="cart-icon">⌂</div>
+            </div>
+        </header>
+
+        <nav class="shop-nav">
+            <a href="#" class="active">music</a>
+            <a href="#">apparel</a>
+            <a href="#">accessories</a>
+            <a href="#">collections</a>
+            <a href="#">shop all</a>
+        </nav>
+
+        <main class="shop-content">
+            <h2 class="shop-section-title">music</h2>
+
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image" style="background-image: url('img/product1.jpg');"></div>
+                    <p class="product-name">private music ultra clear vinyl</p>
+                    <p class="product-price">29.99 USD$</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-image" style="background-image: url('img/product2.jpg');"></div>
+                    <p class="product-name">private music store exclusive metallic gold vinyl</p>
+                    <p class="product-price">34.99 USD$</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-image" style="background-image: url('img/product3.jpg');"></div>
+                    <p class="product-name">private music store exclusive deluxe cd photobook</p>
+                    <p class="product-price">39.99 USD$</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-image" style="background-image: url('img/product4.jpg');"></div>
+                    <p class="product-name">private music cd</p>
+                    <p class="product-price">14.99 USD$</p>
+                </div>
+            </div>
+
+            <button onclick="showPage('main')" class="back-btn shop-back">back</button>
+        </main>
+
+        <footer class="shop-footer">
+            <p>© 2026 all rights reserved</p>
+            <div class="footer-links">
+                <p>privacy policy | terms of use</p>
+                <p>cookies | cookies settings</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- ============ TOUR PAGE ============ -->
+    <div id="tour-page" class="page">
+        <header class="tour-header">
+            <button onclick="showPage('main')" class="back-btn">back</button>
+            <h1>upcoming dates</h1>
+            <div class="tour-header-links">
+                <p>privacy policy | terms of use</p>
+                <p>cookies | cookies settings</p>
+            </div>
+        </header>
+
+        <main class="tour-content">
+            <div class="tour-item">
+                <span class="tour-date">sun, aug 16</span>
+                <div class="tour-location">
+                    <p>wien, austria</p>
+                    <p>metastadt</p>
+                </div>
+                <button class="tickets-btn">tickets</button>
+            </div>
+            <div class="tour-item">
+                <span class="tour-date">tue, aug 18</span>
+                <div class="tour-location">
+                    <p>berlin, germany</p>
+                    <p>parkbuhne wuhlheide</p>
+                </div>
+                <button class="tickets-btn">tickets</button>
+            </div>
+            <div class="tour-item">
+                <span class="tour-date">thu, aug 20</span>
+                <div class="tour-location">
+                    <p>charleville-mezieres, france</p>
+                    <p>cabaret vert 2026</p>
+                </div>
+                <button class="tickets-btn">tickets</button>
+            </div>
+            <div class="tour-item">
+                <span class="tour-date">sat, aug 22</span>
+                <div class="tour-location">
+                    <p>hasselt, belgium</p>
+                    <p>pukkelpop festival 2026</p>
+                </div>
+                <button class="tickets-btn">tickets</button>
+            </div>
+            <div class="tour-item">
+                <span class="tour-date">sun, aug 23</span>
+                <div class="tour-location">
+                    <p>london, united kingdom</p>
+                    <p>deftones at all points east presents outbreak 2026</p>
+                </div>
+                <button class="tickets-btn">tickets</button>
+            </div>
+            <div class="tour-item">
+                <span class="tour-date">tue, aug 25</span>
+                <div class="tour-location">
+                    <p>dublin, ireland</p>
+                    <p>irish museum of modern art</p>
+                </div>
+                <button class="tickets-btn">tickets</button>
+            </div>
+            <div class="tour-item">
+                <span class="tour-date">thu, aug 27</span>
+                <div class="tour-location">
+                    <p>edinburgh, united kingdom</p>
+                    <p>royal highland centre</p>
+                </div>
+                <button class="tickets-btn">tickets</button>
+            </div>
+        </main>
+
+        <footer class="tour-footer">
+            <p>© 2026 all rights reserved</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
